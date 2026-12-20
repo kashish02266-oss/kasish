@@ -1,0 +1,146 @@
+*{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .section1{
+            border: 2px solid;
+            height: 100vh;
+        }
+        .top{
+            border: 2px solid;
+            height: 13%;
+            background-color: #0A0E28;
+        }
+        .topsec{
+            border: 2px solid #0A0E28;
+            height: 70%;
+            width: 90%;
+            margin-top: 10px;
+            margin-left: 75px;
+            display: flex;
+
+        }
+        .icon{
+            border: 2px solid rgb(13, 13, 56);
+            height: 100%;
+            width: 4%;
+            border-radius: 15px;
+            background-color:#00D6F4;
+        }
+        .iconbox{
+            /* border: 2px solid; */
+            height: 60%;
+            width: 80%;
+            margin-top: 8px;
+            margin-left: 5px;
+        }
+        .icon i{
+            font-size: 1.6rem;
+            padding-left: 5px;
+        }
+        .graph{
+            /* border: 2px solid white; */
+            height: 70%;
+            width: 15%;
+            margin-top: 8px;
+            margin-left: 10px;
+            color: #4DFFDB;
+            font-size: 1.5rem;
+            font-family: Plus Jakarta Sans;
+            font-weight: 700;
+        }
+        nav{
+            /* border: 2px solid white; */
+            height: 70%;
+            width: 50%;
+            margin-top: 8px;
+            margin-left: 10%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+        nav a{
+            font-size: 1.2rem;
+            font-family:Montserrat ;
+            color: white;
+            margin-top: 5px;
+            text-decoration: none;
+        }
+        nav a:hover{
+            color: orangered;
+        }
+        .search{
+            /* border: 2px solid white; */
+            height: 75%;
+            width: 3%;
+            margin-left: 250px;
+            margin-top: 10px;
+        }
+        .search i{
+            color: #0000EE;
+            font-size: 1.6rem;
+        }
+        .buttom{
+            border: 2px solid;
+            height: 87%;
+            background-image: url(./assets/bg\ canva.png);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .buttomsec{
+            /* border: 2px solid white; */
+            height: 80%;
+            width: 90%;
+            margin-top: 50px;
+            margin-left: 70px;
+            display: flex;
+        }
+        .bleft{
+            border: 2px solid white;
+            height: 100% ;
+            width: 50%;
+        }
+        .leftbox{
+            /* border: 2px solid white; */
+            height: 90%;
+            width: 85%;
+            margin-top: 20px;
+            margin-left: 50px;
+        }
+        .data{
+            /* border: 2px solid white; */
+            height: 40%;
+            font-size: 3.8rem;
+            font-family:Plus Jakarta Sans ;
+            font-weight: 800;
+            line-height: 70px;
+            color: #53FFDD;
+        }
+        .text1{
+            /* border: 2px solid white; */
+            height: 30%;
+            font-family: Montserrat;
+            line-height: 25px;
+            padding-top: 25px;
+            color: #9B9B9C;
+        }
+        .button{
+            /* border: 2px solid white; */
+            height: 30%;
+        }
+        .start{
+            border: 2px solid #181F39;
+            height: 50%;
+            width: 34%;
+            margin-top: 50px;
+            border-radius: 30px;
+            background-color: #FF7762;
+            font-size: 1.1rem;
+            color: white;
+        }
+        .bright{
+            border: 2px solid white;
+            height: 100%;
+            width: 50%;
+        }
